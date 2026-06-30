@@ -156,7 +156,3 @@ python verify_model.py
 3. Raschka, S. *Build a Large Language Model (From Scratch)*. Manning Publications, 2024.
 
 ---
-
-## Acknowledgements
-
-This project was completed as part of the **CSOC'26 NLP Track Capstone Project**. The implementation follows the methodology described in the original scaling laws paper while adapting the experiments to a compute-constrained environment.
